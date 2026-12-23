@@ -171,9 +171,113 @@ Goals:
 
 Development follows a branch-based workflow.
 
-main
-|
-|-- junior-a
-|
+main\
+|\
+|-- junior-a\
+|\
 |-- junior-b
 
+
+
+## Architecture Overview
+
+The project follows a Model View Controller (MVC) inspired architecture.
+
+During the current Phase 1 implementation, only the Model layer is being developed using pure Java.
+
+The architecture is divided into:
+
+- Model Layer:
+  - Domain entities
+  - Business logic
+  - Services
+  - Repository interfaces
+
+- Controller Layer:
+  - Will be introduced in future phases using Spring Boot REST APIs.
+
+- View Layer:
+  - Not part of the current phase.
+
+
+  ## Phase 1 Layered Architecture
+
+```mermaid
+flowchart TD
+
+A[Unit Tests]
+
+A --> B[Service Layer]
+
+B --> C[Domain Model]
+
+C --> D[Repository Interfaces]
+
+D --> E[In-Memory Repository Implementations]
+```
+
+
+
+## Domain Model UML
+
+```mermaid
+classDiagram
+
+class Cart {
+    +String cartId
+    +String customerId
+    +List<CartItem> items
+    +addItem()
+    +removeItem()
+    +updateQuantity()
+}
+
+class CartItem {
+    +String productId
+    +int quantity
+    +double unitPrice
+}
+
+class Order {
+    +String orderId
+    +double totalAmount
+    +OrderStatus status
+}
+
+class Payment {
+    +String paymentId
+    +PaymentStatus status
+}
+
+class CheckoutService {
+    +checkout()
+}
+
+class PricingCalculator {
+    +calculateTotal()
+}
+
+class PaymentService {
+    +processPayment()
+}
+
+class CartRepository {
+    <<interface>>
+}
+
+class OrderRepository {
+    <<interface>>
+}
+
+Cart "1" --> "*" CartItem
+
+CheckoutService --> Cart
+CheckoutService --> PricingCalculator
+CheckoutService --> PaymentService
+CheckoutService --> OrderRepository
+CheckoutService --> CartRepository
+
+Order --> Payment
+
+PaymentService --> Payment
+```
