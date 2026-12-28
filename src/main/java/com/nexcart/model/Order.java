@@ -16,7 +16,7 @@ public class Order{
     public Order(String orderId, String userId, List<CartItem> items, int totalAmount){
         this.orderId=orderId;
         this.userId=userId;
-        this.items=new ArrayList<>(items);;
+        this.items=new ArrayList<>(items);
         this.totalAmount=totalAmount;
         this.status=OrderStatus.CREATED;
     }

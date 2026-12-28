@@ -23,11 +23,11 @@ public class Payment {
         return orderId;
     }
 
-    public int amount(){
+    public int getAmount(){
         return amount;
     }
 
-    public PaymentStatus getPaymentStatus(){
+    public PaymentStatus getStatus(){
         return status;
     }
 

@@ -1,5 +1,12 @@
 package com.nexcart.repository;
 
-public class OrderRepository {
+import com.nexcart.model.Order;
+
+public interface OrderRepository {
     
+    void save(Order order);
+
+    Order findById(String orderId);
+
+    void delete(String orderId);
 }
