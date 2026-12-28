@@ -1,4 +1,4 @@
-package main.java.com.nexcart.repository.inmemory;
+package com.nexcart.repository.inmemory;
 
 public class InMemoryPaymentRepository {
     

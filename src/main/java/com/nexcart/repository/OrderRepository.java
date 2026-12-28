@@ -1,4 +1,4 @@
-package main.java.com.nexcart.repository;
+package com.nexcart.repository;
 
 public class OrderRepository {
     
