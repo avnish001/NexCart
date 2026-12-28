@@ -12,11 +12,11 @@ public class User {
     private Cart cart;
     private List<Order> orders;
 
-    public User(String userId, String name, String email){
+    public User(String userId, String name, String email, String cartId){
         this.userId=userId;
         this.name=name;
         this.email=email;
-        this.cart=new Cart();
+        this.cart=new Cart(cartId);                                           //using dependency injection
         this.orders=new ArrayList<>();
     }
 
