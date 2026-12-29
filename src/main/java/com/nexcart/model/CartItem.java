@@ -1,5 +1,7 @@
 package com.nexcart.model;
 
+import com.nexcart.exception.InvalidQuantityException;
+
 public class CartItem{
     private String productId; 
     private String productName;
@@ -34,13 +36,17 @@ public class CartItem{
     }
 
     public void decreaseQuantity(){
-        if(quantity>1)
-            quantity--;
+        if(quantity <= 1){
+            throw new InvalidQuantityException("Quantity cannot be less than 1");
+        }
+        quantity--;
     }
 
     public void updateQuantity(int quantity){
-        if(quantity>=1)
-            this.quantity=quantity;
+        if(quantity < 1){
+            throw new InvalidQuantityException("Quantity must be at least 1");
+        }
+        this.quantity = quantity;
     }
 
     public int getTotalPrice(){
