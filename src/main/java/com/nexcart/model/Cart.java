@@ -2,6 +2,7 @@ package com.nexcart.model;
 
 import java.util.List;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Iterator;
 
 public class Cart{
@@ -19,7 +20,7 @@ public class Cart{
     }
 
     public List<CartItem> getItems(){
-        return items;
+        return Collections.unmodifiableList(items);
     }
 
     public void addItem(CartItem item){

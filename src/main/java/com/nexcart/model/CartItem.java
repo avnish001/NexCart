@@ -9,6 +9,10 @@ public class CartItem{
     private int quantity;
 
     public CartItem(String productId, String productName, int price, int quantity){
+        if(quantity < 1){
+            throw new InvalidQuantityException("Quantity must be at least 1");
+        }
+
         this.productId=productId;
         this.productName=productName;
         this.price=price;

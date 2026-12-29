@@ -10,6 +10,10 @@ public class Payment {
     private PaymentStatus status;
     
     public Payment(String paymentId, String orderId, int amount){
+        if(amount < 0){
+            throw new IllegalArgumentException("Payment amount cannot be negative");
+        }
+
         this.paymentId=paymentId;
         this.orderId=orderId;
         this.amount=amount;
