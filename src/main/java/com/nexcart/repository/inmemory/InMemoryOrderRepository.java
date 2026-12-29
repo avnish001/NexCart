@@ -12,7 +12,7 @@ public class InMemoryOrderRepository implements OrderRepository{
     private List<Order> orders;
 
     public InMemoryOrderRepository(){
-        orders=new ArrayList<>();;
+        this.orders=new ArrayList<>();;
     }
 
     public void save(Order order){

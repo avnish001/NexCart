@@ -1,5 +1,43 @@
 package com.nexcart.repository.inmemory;
 
-public class InMemoryCartRepository {
+import com.nexcart.model.Cart;
+import com.nexcart.repository.CartRepository;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Iterator;
+
+public class InMemoryCartRepository implements CartRepository{
+
+    private List<Cart> carts;
+
+    public InMemoryCartRepository(){
+        this.carts=new ArrayList<>();;
+    }
+
+    public void save(Cart cart){
+        carts.add(cart);
+    }
+
+    public Cart findById(String cartId){
+        for(Cart cart:carts){
+            if(cart.getCartId().equals(cartId))
+                return cart;
+        }
+
+        return null;
+    }
+
+    public void delete(String cartId){
+        Iterator<Cart> iterator=carts.iterator();
+
+        while(iterator.hasNext()){
+            Cart cart=iterator.next();
+            if(cart.getCartId().equals(cartId)){
+                iterator.remove();
+                break;
+            }
+        }
+    }
     
 }
