@@ -8,7 +8,9 @@ C:\Projects\NexCart\src\main\java\com\nexcart\model\Order.java
 C:\Projects\NexCart\src\main\java\com\nexcart\model\Payment.java
 C:\Projects\NexCart\src\main\java\com\nexcart\model\User.java
 C:\Projects\NexCart\src\main\java\com\nexcart\repository\CartRepository.java
+C:\Projects\NexCart\src\main\java\com\nexcart\repository\IdempotencyRepository.java
 C:\Projects\NexCart\src\main\java\com\nexcart\repository\inmemory\InMemoryCartRepository.java
+C:\Projects\NexCart\src\main\java\com\nexcart\repository\inmemory\InMemoryIdempotencyRepository.java
 C:\Projects\NexCart\src\main\java\com\nexcart\repository\inmemory\InMemoryOrderRepository.java
 C:\Projects\NexCart\src\main\java\com\nexcart\repository\inmemory\InMemoryPaymentRepository.java
 C:\Projects\NexCart\src\main\java\com\nexcart\repository\OrderRepository.java

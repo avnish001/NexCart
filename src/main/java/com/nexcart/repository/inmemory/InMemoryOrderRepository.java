@@ -15,6 +15,10 @@ public class InMemoryOrderRepository implements OrderRepository{
         this.orders=new ArrayList<>();;
     }
 
+    public List<Order> getOrders(){
+        return orders;
+    }
+
     public void save(Order order){
         orders.add(order);
     }
