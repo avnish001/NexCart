@@ -14,7 +14,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\Aman\AppData\Local\Temp\surefire16452333451384401792\surefirebooter-20261230024125111_3.jar C:\Users\Aman\AppData\Local\Temp\surefire16452333451384401792 2026-12-30T02-41-24_934-jvmRun1 surefire-20261230024125111_1tmp surefire_0-20261230024125111_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Aman\AppData\Local\Temp\surefire12625407094267215985\surefirebooter-20261230030924244_3.jar C:\Users\Aman\AppData\Local\Temp\surefire12625407094267215985 2026-12-30T03-09-24_071-jvmRun1 surefire-20261230030924244_1tmp surefire_0-20261230030924244_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Projects\NexCart\target\test-classes;C:\Projects\NexCart\target\classes;C:\Users\Aman\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Aman\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Aman\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Aman\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Aman\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Aman\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Aman\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Aman\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -29,7 +29,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Aman\AppData\Local\Temp\surefire16452333451384401792\surefirebooter-20261230024125111_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Aman\AppData\Local\Temp\surefire12625407094267215985\surefirebooter-20261230030924244_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
@@ -55,5 +55,5 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="duplicateProductShouldMergeQuantity" classname="com.nexcart.model.CartTest" time="0.001"/>
+  <testcase name="duplicateProductShouldMergeQuantity" classname="com.nexcart.model.CartTest" time="0.003"/>
 </testsuite>

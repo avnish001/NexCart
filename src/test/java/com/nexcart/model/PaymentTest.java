@@ -30,4 +30,13 @@ public class PaymentTest {
             () -> payment.updateStatus(PaymentStatus.INITIATED)
         );
     }
+
+    @Test
+    void paymentShouldRejectNegativeAmount(){
+
+        assertThrows(
+            IllegalArgumentException.class,
+            () -> new Payment("p1","o1",-100)
+        );
+    }
 }

@@ -40,4 +40,15 @@ public class CartItemTest {
         );
     }
 
+    @Test
+    void constructorShouldRejectInvalidQuantity(){
+
+        assertThrows(
+            InvalidQuantityException.class,
+            () -> new CartItem("1","Phone",1000,0)
+        );
+    }
+
+    
+
 }
