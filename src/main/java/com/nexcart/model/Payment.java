@@ -1,6 +1,7 @@
 package com.nexcart.model;
 
 import com.nexcart.enums.PaymentStatus;
+import com.nexcart.exception.InvalidPaymentStateException;
 
 public class Payment {
     private String paymentId;
@@ -31,7 +32,11 @@ public class Payment {
         return status;
     }
 
-    public void updateStatus(PaymentStatus status){
-        this.status=status;
+    public void updateStatus(PaymentStatus newStatus){
+
+        if(this.status == PaymentStatus.SUCCESS || this.status == PaymentStatus.FAILED){
+            throw new InvalidPaymentStateException("Payment is already completed");
+        }
+        this.status = newStatus;
     }
 }
